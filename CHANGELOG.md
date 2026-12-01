@@ -2,6 +2,13 @@
 
 All notable changes for users. The newest version is first.
 
+## 0.6.3
+
+The plugin is the same as in 0.6.2. You do not need to do anything. This version changes only the README.
+
+- **The pictures of the README now show on the Community plugins page of Obsidian, also in the dark look.** Before, the page showed no pictures in the README when your device used the dark look. The dark pictures used short addresses, and the page could not find them. All pictures now use full addresses.
+- **The pictures of the README were made again.** They now show the tree as it looks in version 0.6. They show the same two trees as before.
+
 ## 0.6.2
 
 The tree looks and works as in 0.6.1. You do not need to do anything. Crown and Kin is now in the list of Community plugins in Obsidian. Obsidian checks each plugin in that list by machine. The check of 0.6.1 gave warnings and no errors. This version answers those warnings.

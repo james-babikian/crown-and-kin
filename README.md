@@ -3,8 +3,8 @@
 Crown and Kin is a plugin for Obsidian. It draws the family tree of a noble house, for a strategy game or a role-play game. You change the tree with clicks and taps, on a computer and on a phone. The tree is plain text in your note, so you can also edit it by hand. Your tree stays in your vault.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/hero-dark.png">
-  <img alt="A tree of a noble house in an Obsidian note, with portraits, coats of arms and relation names on the cards." src="docs/images/hero-light.png" width="748">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/james-babikian/crown-and-kin/HEAD/docs/images/hero-dark.png">
+  <img alt="A tree of a noble house in an Obsidian note, with portraits, coats of arms and relation names on the cards." src="https://raw.githubusercontent.com/james-babikian/crown-and-kin/HEAD/docs/images/hero-light.png" width="748">
 </picture>
 
 ## Install
@@ -71,8 +71,8 @@ If Obsidian shows the window "Do you trust the author of this vault?", select "T
 11. To reverse a change, select Undo in the person window, or run the command "Undo last tree edit".
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/first-tree-dark.png">
-  <img alt="A tree with a couple and one child, with the relation names on the cards." src="docs/images/first-tree-light.png" width="560">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/james-babikian/crown-and-kin/HEAD/docs/images/first-tree-dark.png">
+  <img alt="A tree with a couple and one child, with the relation names on the cards." src="https://raw.githubusercontent.com/james-babikian/crown-and-kin/HEAD/docs/images/first-tree-light.png" width="560">
 </picture>
 
 ## What else the plugin does
